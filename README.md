@@ -1,8 +1,8 @@
-# 💫 About Me:
+# 🦇 Sobre mim:
 Movido pela curiosidade, guiado por dados e apaixonado por boas arquiteturas.<br>Transformando problemas complexos em código simples e escalável.<br>Focado em resolver problemas reais com tecnologia, lógica e café.<br><br>
 
 
-## 🌐 Socials:
+##  Redes sociais:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/757391636861812766) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dinizasf) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@dinizzsx) 
 
 # 💻 Tech Stack:
