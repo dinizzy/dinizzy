@@ -1,4 +1,6 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://4kwallpapers.com/images/walls/thumbs_2t/7483.jpg" width="100%" />
+</p>
 ## # Olá! Eu sou o Alécio Diniz 👋
 
 ### Desenvolvedor Backend | Java | Spring Boot | Django
