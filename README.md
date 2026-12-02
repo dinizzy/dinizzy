@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://4kwallpapers.com/images/walls/thumbs_2t/7483.jpg" width="100%" />
+  <img src="https://4kwallpapers.com/images/walls/thumbs_2t/7483.jpg" width="850" height="220" />
 </p>
 ## # Olá! Eu sou o Alécio Diniz 👋
 
