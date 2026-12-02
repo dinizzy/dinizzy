@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://4kwallpapers.com/images/walls/thumbs_2t/7483.jpg" width="850" height="220" />
+  <img src="https://4kwallpapers.com/images/walls/thumbs_2t/7483.jpg](https://img.magnific.com/free-photo/digital-art-with-city-landscape-architecture_23-2151065702.jpg" />
 </p>
 ## # Olá! Eu sou o Alécio Diniz 👋
 
